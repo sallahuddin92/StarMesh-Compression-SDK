@@ -1,0 +1,13 @@
+{
+  "metadataVersion": 1,
+  "appDomain": "runtime-config",
+  "payloadKind": "config-bundle",
+  "cachePolicy": "versioned",
+  "signingPolicy": "recommended",
+  "compressionPurpose": "distribute settings to clients",
+  "sourceDescription": "Generic configuration sample data",
+  "createdBy": "StarMesh Compression SDK",
+  "notes": [
+    "reference example"
+  ]
+}

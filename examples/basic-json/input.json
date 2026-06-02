@@ -1,0 +1,17 @@
+{
+  "title": "Generic offline dataset",
+  "items": [
+    {
+      "id": "cfg-1",
+      "value": "alpha"
+    },
+    {
+      "id": "cfg-2",
+      "value": "beta"
+    },
+    {
+      "id": "cfg-3",
+      "value": "gamma"
+    }
+  ]
+}

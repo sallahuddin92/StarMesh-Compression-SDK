@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "datasetId": "offline-cache",
+  "datasetName": "Offline Cache Snapshot",
+  "schemaVersion": "1",
+  "recordCount": 3,
+  "createdAt": "2026-06-02T00:00:00Z",
+  "contentType": "application/json",
+  "producer": "StarMesh Compression SDK",
+  "compressionProfile": "cache-snapshot",
+  "compatibility": [
+    "sm-v1"
+  ],
+  "tags": [
+    "cache",
+    "offline",
+    "snapshot"
+  ]
+}

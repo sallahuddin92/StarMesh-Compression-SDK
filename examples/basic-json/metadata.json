@@ -1,0 +1,14 @@
+{
+  "metadataVersion": 1,
+  "appDomain": "offline-first",
+  "payloadKind": "structured-json",
+  "cachePolicy": "cache-first",
+  "signingPolicy": "optional",
+  "compressionPurpose": "baseline",
+  "sourceDescription": "Generic key-value sample data",
+  "createdBy": "StarMesh Compression SDK",
+  "notes": [
+    "reference example"
+  ],
+  "customMetadata": "kept"
+}

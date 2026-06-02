@@ -1,0 +1,13 @@
+{
+  "metadataVersion": 1,
+  "appDomain": "location-services",
+  "payloadKind": "geo-directory",
+  "cachePolicy": "region-aware",
+  "signingPolicy": "optional",
+  "compressionPurpose": "portable place lookup bundle",
+  "sourceDescription": "Generic geo-place sample data",
+  "createdBy": "StarMesh Compression SDK",
+  "notes": [
+    "reference example"
+  ]
+}

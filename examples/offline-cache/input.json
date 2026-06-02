@@ -1,0 +1,19 @@
+{
+  "cacheEntries": [
+    {
+      "key": "home",
+      "ttlSeconds": 3600,
+      "etag": "abc123"
+    },
+    {
+      "key": "settings",
+      "ttlSeconds": 86400,
+      "etag": "def456"
+    },
+    {
+      "key": "help",
+      "ttlSeconds": 86400,
+      "etag": "ghi789"
+    }
+  ]
+}

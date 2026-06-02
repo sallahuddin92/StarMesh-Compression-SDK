@@ -1,0 +1,14 @@
+{
+  "products": [
+    {
+      "id": "P-100",
+      "name": "Snack Bar",
+      "inStock": true
+    },
+    {
+      "id": "P-101",
+      "name": "Seasoning Mix",
+      "inStock": true
+    }
+  ]
+}

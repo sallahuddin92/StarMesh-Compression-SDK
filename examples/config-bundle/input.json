@@ -1,0 +1,14 @@
+{
+  "defaults": {
+    "locale": "en",
+    "theme": "system",
+    "featureFlags": [
+      "compact-ui",
+      "offline-mode"
+    ]
+  },
+  "rollout": {
+    "revision": 7,
+    "enabled": true
+  }
+}

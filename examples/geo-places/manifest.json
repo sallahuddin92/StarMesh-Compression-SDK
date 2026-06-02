@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "datasetId": "geo-places",
+  "datasetName": "Geo Places",
+  "schemaVersion": "1",
+  "recordCount": 3,
+  "createdAt": "2026-06-02T00:00:00Z",
+  "contentType": "application/json",
+  "producer": "StarMesh Compression SDK",
+  "compressionProfile": "geo-lookup",
+  "compatibility": [
+    "sm-v1"
+  ],
+  "tags": [
+    "geo",
+    "places",
+    "offline"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@starmesh/sdk-js",
+  "version": "0.1.0-rc.1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test:unit": "node --test $(find tests -name '*.test.js' | sort)",
+    "test": "npm run test:unit",
+    "generate:vectors": "node scripts/generate-vectors.mjs",
+    "pack:dry-run": "npm pack --dry-run --json"
+  }
+}

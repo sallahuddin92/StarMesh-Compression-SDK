@@ -1,0 +1,19 @@
+{
+  "documents": [
+    {
+      "id": "doc-1",
+      "title": "Welcome Guide",
+      "format": "pdf"
+    },
+    {
+      "id": "doc-2",
+      "title": "FAQ",
+      "format": "md"
+    },
+    {
+      "id": "doc-3",
+      "title": "Release Notes",
+      "format": "html"
+    }
+  ]
+}

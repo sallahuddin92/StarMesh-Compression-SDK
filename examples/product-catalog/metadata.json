@@ -1,0 +1,16 @@
+{
+  "metadataVersion": 1,
+  "appDomain": "offline-first",
+  "payloadKind": "product-catalog",
+  "cachePolicy": "stale-while-revalidate",
+  "signingPolicy": "optional",
+  "compressionPurpose": "compact catalog lookup",
+  "sourceDescription": "Generic product catalog sample data",
+  "createdBy": "StarMesh Compression SDK",
+  "notes": [
+    "reference example"
+  ],
+  "customMetadata": {
+    "region": "global"
+  }
+}

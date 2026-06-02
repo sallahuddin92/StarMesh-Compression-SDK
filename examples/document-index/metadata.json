@@ -1,0 +1,13 @@
+{
+  "metadataVersion": 1,
+  "appDomain": "content-library",
+  "payloadKind": "document-index",
+  "cachePolicy": "index-only",
+  "signingPolicy": "optional",
+  "compressionPurpose": "ship searchable document metadata",
+  "sourceDescription": "Generic document index sample data",
+  "createdBy": "StarMesh Compression SDK",
+  "notes": [
+    "reference example"
+  ]
+}

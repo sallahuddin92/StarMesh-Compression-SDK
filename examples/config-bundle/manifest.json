@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "datasetId": "config-bundle",
+  "datasetName": "Config Bundle",
+  "schemaVersion": "1",
+  "recordCount": 2,
+  "createdAt": "2026-06-02T00:00:00Z",
+  "contentType": "application/json",
+  "producer": "StarMesh Compression SDK",
+  "compressionProfile": "config-pack",
+  "compatibility": [
+    "sm-v1"
+  ],
+  "tags": [
+    "config",
+    "bundle",
+    "offline"
+  ]
+}

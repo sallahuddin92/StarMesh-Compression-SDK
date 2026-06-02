@@ -1,0 +1,19 @@
+{
+  "places": [
+    {
+      "id": "place-1",
+      "name": "Library",
+      "region": "north"
+    },
+    {
+      "id": "place-2",
+      "name": "Cafe",
+      "region": "central"
+    },
+    {
+      "id": "place-3",
+      "name": "Park",
+      "region": "east"
+    }
+  ]
+}

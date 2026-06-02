@@ -1,0 +1,13 @@
+{
+  "metadataVersion": 1,
+  "appDomain": "offline-first",
+  "payloadKind": "cache-snapshot",
+  "cachePolicy": "offline-only",
+  "signingPolicy": "optional",
+  "compressionPurpose": "portable cache bundle",
+  "sourceDescription": "Generic offline cache sample data",
+  "createdBy": "StarMesh Compression SDK",
+  "notes": [
+    "reference example"
+  ]
+}

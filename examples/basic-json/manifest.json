@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 1,
+  "datasetId": "basic-json",
+  "datasetName": "Basic JSON Dataset",
+  "schemaVersion": "1",
+  "recordCount": 3,
+  "createdAt": "2026-06-02T00:00:00Z",
+  "contentType": "application/json",
+  "producer": "StarMesh Compression SDK",
+  "compressionProfile": "default",
+  "compatibility": [
+    "sm-v1"
+  ],
+  "tags": [
+    "generic",
+    "json",
+    "offline"
+  ],
+  "customField": "reference"
+}

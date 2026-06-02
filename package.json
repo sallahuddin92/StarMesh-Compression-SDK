@@ -1,0 +1,23 @@
+{
+  "name": "starmesh-compression-sdk",
+  "private": true,
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/js"
+  ],
+  "scripts": {
+    "test:unit": "npm --prefix packages/js test",
+    "test:compat": "node --test $(find tests/compatibility -name '*.test.js' | sort)",
+    "test:compat:local": "npm run test:compat",
+    "test": "npm run test:unit && npm run test:compat",
+    "typecheck": "tsc -p tsconfig.json",
+    "vectors": "node packages/js/scripts/generate-vectors.mjs",
+    "pack:dry-run": "cd packages/js && npm pack --dry-run --json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.16.0",
+    "typescript": "^5.8.3"
+  }
+}
